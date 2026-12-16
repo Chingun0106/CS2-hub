@@ -1,14 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CS2 HUB</title>
 
     <style>
         body {
+            margin: 0;
             background-color: #181818;
             color: white;
             font-family: Arial;
             text-align: center;
+        }
+
+        h1 {
+            color: orange;
+            font-size: 40px;
         }
 
         nav {
@@ -18,11 +27,45 @@
 
         nav a {
             color: white;
-            margin: 15px;
+            margin: 10px;
+            display: inline-block;
         }
 
-        h1 {
+        a:hover {
             color: orange;
+        }
+
+        a:focus {
+            outline: 3px solid orange;
+        }
+
+        .banner {
+            background-color: #242424;
+            padding: 60px 20px;
+        }
+
+        .box {
+            background-color: #333333;
+            padding: 25px;
+            margin: 20px;
+            width: 220px;
+            max-width: 80%;
+            display: inline-block;
+            border-radius: 8px;
+        }
+
+        .box h3 {
+            color: orange;
+        }
+
+        .box a {
+            color: white;
+        }
+
+        footer {
+            background-color: #333333;
+            padding: 20px;
+            margin-top: 40px;
         }
     </style>
 </head>
@@ -39,15 +82,38 @@
         <a href="rankings.html">Rankings</a>
     </nav>
 
-    <h2>Welcome to CS2 HUB</h2>
+    <main>
+        <div class="banner">
+            <h2>Welcome to CS2 HUB</h2>
+            <p>Your home for Counter-Strike 2 esports.</p>
+            <p>News, matches, results and team rankings.</p>
+        </div>
 
-    <p>A website for Counter-Strike 2 fans.</p>
+        <h2>Explore CS2</h2>
 
-    <p>Find news, matches, results and team rankings.</p>
+        <div class="box">
+            <h3>Latest News</h3>
+            <p>Discover CS2 updates.</p>
+            <a href="news.html">Read News</a>
+        </div>
 
-    <hr>
+        <div class="box">
+            <h3>Matches</h3>
+            <p>Explore upcoming matches.</p>
+            <a href="matches.html">View Matches</a>
+        </div>
 
-    <p>CS2 HUB 2026</p>
+        <div class="box">
+            <h3>Rankings</h3>
+            <p>Explore professional teams.</p>
+            <a href="rankings.html">View Rankings</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>CS2 HUB 2026</p>
+        <p>Student UI Design Project</p>
+    </footer>
 
 </body>
 </html>
