@@ -2,14 +2,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CS2 HUB - Rankings</title>
 
     <style>
         body {
+            margin: 0;
             background-color: #181818;
             color: white;
             font-family: Arial;
             text-align: center;
+        }
+
+        h1 {
+            color: orange;
+            font-size: 40px;
         }
 
         nav {
@@ -19,38 +27,29 @@
 
         nav a {
             color: white;
-            margin: 15px;
+            margin: 10px;
+            display: inline-block;
         }
 
-        h1 {
+        a:focus {
+            outline: 3px solid orange;
+        }
+
+        h3 {
+            background-color: #333333;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 8px;
             color: orange;
         }
+
+        footer {
+            background-color: #333333;
+            padding: 20px;
+            margin-top: 40px;
+        }
     </style>
-    body {
-    margin: 0;
-}
-
-h1 {
-    font-size: 40px;
-}
-
-nav a {
-    margin: 10px;
-    display: inline-block;
-}
-
-a:focus {
-    outline: 3px solid orange;
-}
-
-h3 {
-    background-color: #333333;
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 500px;
-    border-radius: 8px;
-    color: orange;
-}
 </head>
 
 <body>
@@ -65,19 +64,21 @@ h3 {
         <a href="rankings.html">Rankings</a>
     </nav>
 
-    <h2>Team Rankings</h2>
+    <main>
+        <h2>Team Rankings</h2>
+        <p>Example CS2 team rankings</p>
 
-    <p>Example CS2 team rankings</p>
+        <h3>1. Vitality</h3>
+        <h3>2. NAVI</h3>
+        <h3>3. Spirit</h3>
+        <h3>4. G2</h3>
+        <h3>5. FaZe</h3>
+    </main>
 
-    <h3>1. Vitality</h3>
-    <h3>2. NAVI</h3>
-    <h3>3. Spirit</h3>
-    <h3>4. G2</h3>
-    <h3>5. FaZe</h3>
-
-    <hr>
-
-    <p>CS2 HUB 2026</p>
+    <footer>
+        <p>CS2 HUB 2026</p>
+        <p>Student UI Design Project</p>
+    </footer>
 
 </body>
 </html>
