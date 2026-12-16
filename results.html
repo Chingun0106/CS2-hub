@@ -2,14 +2,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CS2 HUB - Results</title>
 
     <style>
         body {
+            margin: 0;
             background-color: #181818;
             color: white;
             font-family: Arial;
             text-align: center;
+        }
+
+        h1 {
+            color: orange;
+            font-size: 40px;
         }
 
         nav {
@@ -19,38 +27,29 @@
 
         nav a {
             color: white;
-            margin: 15px;
+            margin: 10px;
+            display: inline-block;
         }
 
-        h1 {
+        a:focus {
+            outline: 3px solid orange;
+        }
+
+        h3 {
+            background-color: #333333;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 8px;
             color: orange;
         }
+
+        footer {
+            background-color: #333333;
+            padding: 20px;
+            margin-top: 40px;
+        }
     </style>
-    body {
-    margin: 0;
-}
-
-h1 {
-    font-size: 40px;
-}
-
-nav a {
-    margin: 10px;
-    display: inline-block;
-}
-
-a:focus {
-    outline: 3px solid orange;
-}
-
-h3 {
-    background-color: #333333;
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 500px;
-    border-radius: 8px;
-    color: orange;
-}
 </head>
 
 <body>
@@ -65,22 +64,24 @@ h3 {
         <a href="rankings.html">Rankings</a>
     </nav>
 
-    <h2>Match Results</h2>
+    <main>
+        <h2>Match Results</h2>
+        <p>Example match results</p>
 
-    <p>Example match results</p>
+        <h3>NAVI 2 - 1 Vitality</h3>
+        <p>Winner: NAVI</p>
 
-    <h3>NAVI 2 - 1 Vitality</h3>
-    <p>Winner: NAVI</p>
+        <h3>FaZe 0 - 2 G2</h3>
+        <p>Winner: G2</p>
 
-    <h3>FaZe 0 - 2 G2</h3>
-    <p>Winner: G2</p>
+        <h3>Spirit 2 - 0 MOUZ</h3>
+        <p>Winner: Spirit</p>
+    </main>
 
-    <h3>Spirit 2 - 0 MOUZ</h3>
-    <p>Winner: Spirit</p>
-
-    <hr>
-
-    <p>CS2 HUB 2026</p>
+    <footer>
+        <p>CS2 HUB 2026</p>
+        <p>Student UI Design Project</p>
+    </footer>
 
 </body>
 </html>
